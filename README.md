@@ -29,7 +29,7 @@
 
 ---
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=22&color=FFFFFF&center=true&vCenter=true&width=400&lines=PROJECTS" />
 </div>
 
@@ -37,7 +37,7 @@
 |---|---|---|---|
 | **Stake Casino Platform (current)** | Stake-inspired casino UI: slots, live casino, sports, wallet | React, Tailwind, Vite, Axios, SWR | [Live](https://stakeclone-sandy.vercel.app) |
 | **RoyalBet Game** | Casino gaming UI with multilingual support | React, Vite, Tailwind, Formik, SWR | [Live](https://royalbetturnkeyx.vercel.app) |
-| **Reddy Anna Bet** | Betting UI with auth flows and user dashboard | React, Vite, Tailwind, Axios, SWR | [Live](https://reddyannabetnex.vercel.app) |
+| **Reddy Anna Bet** | Betting UI with auth flows and user dashboard | React, Vite, Tailwind, Axios, SWR | [Live](https://reddyannabetnex.vercel.app) | -->
 
 ---
 
