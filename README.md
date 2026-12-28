@@ -1,73 +1,80 @@
-<h1 align="center">Hey, I'm Sunil Jangir 👋</h1>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=30&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Sunil+Jangir;Frontend+Developer;Building+Real-World+Applications" alt="Typing SVG" />
+
+  <p align="center">
+    <code>FRONTEND DEVELOPER | REACT.JS • NEXT.JS • ASTRO | JAIPUR, INDIA</code>
+  </p>
+
+  <p align="center">
+    <a href="https://linkedin.com/in/sunil9821"><img src="https://img.shields.io/badge/LinkedIn-2b6bfb?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="mailto:codes.sunil@gmail.com"><img src="https://img.shields.io/badge/Email-fb592b?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  </p>
+</div>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Frontend+Developer+%7C+React+%7C+Next.js;Clean+UI.+Smart+Code.+Real+Products." alt="Typing SVG" />
+  <i>Frontend Developer at Integritygrove Technology, building responsive, high-performance web apps with React.js, Next.js and Astro.</i>
 </p>
 
-<h4 align="center">
-  <a href="https://sunil-jangid.vercel.app"><b>Portfolio</b></a>
-  •
-  <a href="https://github.com/sunil-9821"><b>GitHub</b></a>
-  •
-  <a href="https://linkedin.com/in/sunil9821"><b>LinkedIn</b></a>
-  •
-  <a href="mailto:sunil808191@gmail.com">Email</a>
-</h4>
-
 ---
-
-## Introduction
-
-I'm a **Frontend Developer** based in Rajasthan, India, focused on building modern, responsive and production-ready web applications with **React** and **Next.js**. I enjoy turning ideas into clean interfaces, reusable components and smooth user experiences.
-
----
-
-## Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,tailwind,firebase,figma,git,vercel,vite&theme=dark&perline=8"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=22&color=FFFFFF&center=true&vCenter=true&width=400&lines=TECH+STACK+I+USE" />
+</div>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,redux,tailwind,bootstrap,materialui,nodejs,express,mongodb,git,github,vite,vscode,postman&perline=6" />
+  </a>
+</p>
+
+---
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=22&color=FFFFFF&center=true&vCenter=true&width=400&lines=PROJECTS" />
+</div>
+
+| Project | About | Tech | Demo |
+|---|---|---|---|
+| **Stake Casino Platform (current)** | Stake-inspired casino UI: slots, live casino, sports, wallet | React, Tailwind, Vite, Axios, SWR | [Live](https://stakeclone-sandy.vercel.app) |
+| **RoyalBet Game** | Casino gaming UI with multilingual support | React, Vite, Tailwind, Formik, SWR | [Live](https://royalbetturnkeyx.vercel.app) |
+| **Reddy Anna Bet** | Betting UI with auth flows and user dashboard | React, Vite, Tailwind, Axios, SWR | [Live](https://reddyannabetnex.vercel.app) |
+
+---
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=22&color=FFFFFF&center=true&vCenter=true&width=400&lines=CONTRIBUTION+ACTIVITY" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sunil-9821/sunil-9821/output/activity-graph.svg" width="100%" alt="Sunil Jangir's Contribution Graph" />
+</div>
+
+<div align="center" style="margin-top: 15px;">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunil-9821/sunil-9821/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sunil-9821/sunil-9821/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/sunil-9821/sunil-9821/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<div align="center" style="margin-top: 15px;">
+  <img src="https://streak-stats.demolab.com/?user=sunil-9821&theme=tokyonight&hide_border=true&background=0D1117" width="50%" />
 </div>
 
 ---
 
-## GitHub Stats
-
-<table>
-<thead><tr><th>Overview</th><th>Streak</th></tr></thead>
-<tbody>
-<tr>
-<td><img width="100%" src="https://github-readme-stats.vercel.app/api?username=sunil-9821&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8&text_color=c4b5fd"/></td>
-<td><img width="100%" src="https://streak-stats.demolab.com?user=sunil-9821&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA"/></td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead><tr><th>Contribution Snake</th></tr></thead>
-<tbody>
-<tr><td>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
-</td></tr>
-</tbody>
-</table>
+<div align="center">
+  <p><b>🤝 LET'S COLLABORATE & BUILD SOMETHING EXTRAORDINARY</b></p>
+  <p align="center">
+    <a href="https://wa.me/918058232707"><img src="https://img.shields.io/badge/WhatsApp-Start_a_Project-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+    <a href="mailto:codes.sunil@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_Touch-FB592B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  </p>
+</div>
 
 ---
 
-## Contact me
-
-<p align="center">
-<a href="mailto:sunil808191@gmail.com"><img src="https://img.shields.io/badge/gmail-%2300acee.svg?color=EA4335&style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://linkedin.com/in/sunil9821"><img src="https://img.shields.io/badge/linkedin-%2300acee.svg?color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/sunil-9821"><img src="https://img.shields.io/badge/github-%2300acee.svg?color=181717&style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://sunil-jangid.vercel.app"><img src="https://img.shields.io/badge/portfolio-%2300acee.svg?color=7C3AED&style=for-the-badge&logo=vercel&logoColor=white" /></a>
-</p>
-
-<p align="center">
-<img src="https://api.visitorbadge.io/api/visitors?path=sunil-9821&label=VISITORS&countColor=%237c3aed&style=for-the-badge" />
-</p>
-
-<p align="center"><i>🚀 "Clean UI · Powerful Logic · Real Products"</i></p>
+<div align="center">
+  <code>LEARNING • BUILDING • UPGRADING</code>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=sunil-9821&base=3000&label=Profile%20views&color=D99B2A&style=flat-square" alt="Views" />
+</div>
